@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test-run:
+    name: cargo build + test + sample run (third-party verify)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Cargo build (release)
+        run: cargo build --release --locked
+      - name: Cargo test
+        run: cargo test --locked
+      - name: Sample run - company
+        run: ./target/release/multi-agent-mep company
+      - name: Sample run - school brief
+        run: ./target/release/multi-agent-mep "school building venum 20000 sqft budget 3 crore"
