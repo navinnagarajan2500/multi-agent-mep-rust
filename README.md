@@ -56,3 +56,24 @@ human verification are required for real drawings and calculations.
 ## License
 
 MIT OR Apache-2.0 (see LICENSE-MIT / LICENSE-APACHE).
+
+## Testing
+
+**89 automated tests** (79 unit + 10 CLI integration), run on every push
+by GitHub Actions CI (build + test + sample runs on GitHub's servers —
+third-party verification, green tick on the repo):
+
+```bash
+cargo test
+```
+
+Coverage: registry integrity (12,000 agents, 54 divisions, unique ids,
+every reporting chain reaches the Owner, no cycles), Inspection /
+Science / Weather / Environment / Government Rules / Soil / Demo /
+Design / Approval teams present, Chief Judge + CEO + Board structure,
+brief parsing (school/house/hospital/office/hotel/warehouse/college/
+factory, crore/lakh, sqft/cent/ground/acre, Tanglish), estimate math,
+Chief Judge verdicts (shortfall rejection with exact amount, missing
+budget/area), Owner-correction safety guard, routing (specialists only,
+workforce standby), up/down reporting chains, room programs, and
+end-to-end CLI behaviour including error handling.
